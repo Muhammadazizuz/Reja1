@@ -3,10 +3,21 @@
   "profession": "Software Engineer",
   "age": 20,
   "residence": "S.Korea",
-  "adress": "S.Korea, Busan",
-  "languages": ["Uzbek","Korean", "English"],
-  "skills": ["Html","Css","Js","NodeJS","Python"],
-  "extra_skills": ["Bootstrap, Materialize", "Styling, Sass", "Django, Flask", "GIT Knowledge"],
+  "freelance": "Available",
+  "adress": "Busan, S.Korea",
+  "languages": [
+    { "name": "Uzbek", "level": 100 },
+    { "name": "English", "level": 80 },
+    { "name": "Korean", "level": 60 }
+  ],
+  "skills": [
+    { "name": "Html", "level": 90 },
+    { "name": "Css", "level": 85 },
+    { "name": "Js", "level": 80 },
+    { "name": "NodeJS", "level": 75 },
+    { "name": "Python", "level": 85 }
+  ],
+  "extra_skills": ["Bootstrap, NodeJS", "Styling, CSS", "Django, Flask", "GIT Knowledge"],
   "work_place": "IT Company",
   "service_desc": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat...",
   "about_me": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Et, volutpat feugiat placerat lobortis. Natoq...",

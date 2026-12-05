@@ -2,16 +2,204 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>REJA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap"
       rel="stylesheet"
-      href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css"
-      integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS"
-      crossorigin="anonymous"
     />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/harid/main.css" />
+    <title>Portfolio</title>
   </head>
-  <body style="background-color: #b8bbd1">
-    <h1>hello</h1>
+
+  <body>
+    <div class="frame">
+      <div class="main_frame">
+        <!-- ================= LEFT FRAME ================= -->
+        <div class="left_frame">
+          <!-- Profile -->
+          <div class="left_1">
+            <div class="left_1_1">
+              <img src="/harid/images/Profile.png" alt="<%= user.name %>" />
+            </div>
+
+            <div class="left_1_2"><%= user.name %></div>
+
+            <div class="left_1_3"><%= user.profession %></div>
+
+            <div class="left_1_icons">
+              <a class="link_href" href="">
+                <div class="icon">
+                  <img src="/harid/icon/Icons-facebook.svg" class="icon-1" alt="facebook" />
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <img src="/harid/icon/Icons-dribbble.svg" class="icon-1" alt="dribbble" />
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <img src="/harid/icon/Icons-instagram.svg" class="icon-1" alt="instagram" />
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <img src="/harid/icon/Icons-linkedin.svg" class="icon-1" alt="linkedin" />
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <img src="/harid/icon/Icons-twitter.svg" class="icon-1" alt="twitter" />
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <img src="/harid/icon/Icons-Youtube.svg" class="icon-1" alt="youtube" />
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="marginer"></div>
+
+          <!-- About -->
+          <div class="left_2">
+            <div class="about_row">
+              <span class="about_label">Age:</span>
+              <span class="about_value"><%= user.age %></span>
+            </div>
+            <div class="about_row">
+              <span class="about_label">Residence:</span>
+              <span class="about_value"><%= user.residence %></span>
+            </div>
+            <div class="about_row">
+              <span class="about_label">Freelance:</span>
+              <span class="about_value available"><%= user.freelance %></span>
+            </div>
+            <div class="about_row">
+              <span class="about_label">Address:</span>
+              <span class="about_value"><%= user.adress %></span>
+            </div>
+          </div>
+
+          <div class="marginer"></div>
+
+          <!-- Languages -->
+          <div class="left_3">
+            <div class="left_title">Languages</div>
+            <% user.languages.forEach(function (lang) { %>
+            <div class="progress_item">
+              <div class="progress_text">
+                <span><%= lang.name %></span>
+                <span><%= lang.level %>%</span>
+              </div>
+              <div class="progress_bar">
+                <div class="progress_fill" style="width: calc(<%= lang.level %>% - 3px)"></div>
+              </div>
+            </div>
+            <% }) %>
+          </div>
+
+          <div class="marginer"></div>
+
+          <!-- Skills -->
+          <div class="left_4">
+            <div class="left_title">Skills</div>
+            <% user.skills.forEach(function (skill) { %>
+            <div class="progress_item">
+              <div class="progress_text">
+                <span><%= skill.name %></span>
+                <span><%= skill.level %>%</span>
+              </div>
+              <div class="progress_bar">
+                <div class="progress_fill" style="width: calc(<%= skill.level %>% - 3px)"></div>
+              </div>
+            </div>
+            <% }) %>
+          </div>
+
+          <div class="marginer"></div>
+
+          <!-- Extra Skills -->
+          <div class="left_5">
+            <div class="left_title">Extra Skills</div>
+            <% user.extra_skills.forEach(function (extra) { %>
+            <div class="extra_item">
+              <svg class="extra_icon" width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0.5" y="0.5" width="9" height="9" stroke="#FFB400" />
+                <rect x="5.5" y="5.5" width="9" height="9" stroke="#FFB400" />
+              </svg>
+              <span><%= extra %></span>
+            </div>
+            <% }) %>
+          </div>
+
+          <div class="marginer"></div>
+        </div>
+
+        <!-- ================= MIDDLE FRAME (draft) ================= -->
+        <div class="midd_frame">
+          <div class="draft_hero"></div>
+
+          <div class="draft_section">
+            <div class="draft_title"></div>
+            <div class="draft_desc"></div>
+
+            <div class="draft_cards">
+              <div class="draft_card">
+                <div class="draft_card_icon"></div>
+                <div class="draft_card_line"></div>
+                <div class="draft_card_line short"></div>
+              </div>
+              <div class="draft_card">
+                <div class="draft_card_icon"></div>
+                <div class="draft_card_line"></div>
+                <div class="draft_card_line short"></div>
+              </div>
+              <div class="draft_card">
+                <div class="draft_card_icon"></div>
+                <div class="draft_card_line"></div>
+                <div class="draft_card_line short"></div>
+              </div>
+              <div class="draft_card">
+                <div class="draft_card_icon"></div>
+                <div class="draft_card_line"></div>
+                <div class="draft_card_line short"></div>
+              </div>
+              <div class="draft_card">
+                <div class="draft_card_icon"></div>
+                <div class="draft_card_line"></div>
+                <div class="draft_card_line short"></div>
+              </div>
+              <div class="draft_card">
+                <div class="draft_card_icon"></div>
+                <div class="draft_card_line"></div>
+                <div class="draft_card_line short"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= RIGHT FRAME (draft) ================= -->
+         <div class="right_frame">
+          <!-- <div class="draft_contrast"></div>
+          <div class="draft_menu">
+            <div class="draft_menu_item"></div>
+            <div class="draft_menu_item"></div>
+            <div class="draft_menu_item"></div>
+            <div class="draft_menu_item"></div>
+            <div class="draft_menu_item"></div>
+            <div class="draft_menu_item"></div>
+          </div> -->
+        </div>
+      </div>
+    </div>
   </body>
 </html>

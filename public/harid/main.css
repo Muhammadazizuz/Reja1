@@ -1,0 +1,332 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+}
+
+.frame {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  background: #e5e5e5;
+}
+
+.main_frame {
+  position: relative;
+  width: 1440px;
+  height: 1315px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  background: #f0f0f6;
+  flex-shrink: 0;
+}
+
+/* ================= LEFT FRAME ================= */
+
+.main_frame .left_frame {
+  position: relative;
+  width: 305px;
+  height: 1315px;
+  padding-top: 47px;
+  padding-left: 47px;
+  background-color: white;
+  flex-shrink: 0;
+}
+
+/* ---------- Profile ---------- */
+
+.main_frame .left_1 {
+  position: relative;
+  width: 228px;
+  padding-bottom: 29px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main_frame .left_1 .left_1_1 {
+  width: 156px;
+  height: 135px;
+}
+
+.main_frame .left_1 .left_1_1 img {
+  width: 156px;
+  height: 135px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.main_frame .left_1 .left_1_2 {
+  margin-top: 27px;
+  font-family: Inter, sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 123.6%;
+  text-transform: capitalize;
+  color: #2b2b2b;
+}
+
+.main_frame .left_1 .left_1_3 {
+  margin-top: 5px;
+  font-family: Inter, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  text-transform: capitalize;
+  color: #767676;
+}
+
+.main_frame .left_1 .left_1_icons {
+  width: 228px;
+  margin-top: 18px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.main_frame .left_1 .left_1_icons .link_href {
+  text-decoration: none;
+  color: black;
+}
+
+.main_frame .left_1 .left_1_icons .link_href .icon {
+  width: 25px;
+  height: 21.6px;
+  border-radius: 50%;
+  filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.25));
+  background: #ffb400;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main_frame .left_1 .left_1_icons .link_href .icon .icon-1 {
+  width: 14.6px;
+  height: 12.6px;
+}
+
+/* ---------- Divider ---------- */
+
+.main_frame .marginer {
+  width: 220px;
+  height: 0;
+  margin-top: 25px;
+  margin-bottom: 24px;
+  border-top: 1.5px solid #f0f0f6;
+}
+
+/* ---------- About (Age, Residence...) ---------- */
+
+.main_frame .left_frame .left_2 {
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.main_frame .left_frame .about_row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 24px;
+  font-size: 15px;
+  line-height: 24px;
+  color: #2b2b2b;
+  text-transform: capitalize;
+}
+
+.main_frame .left_frame .about_label {
+  background: #ffb400;
+  padding: 0 5px;
+  height: 24px;
+}
+
+.main_frame .left_frame .about_value {
+  text-align: right;
+}
+
+.main_frame .left_frame .about_value.available {
+  color: #7eb942;
+}
+
+/* ---------- Section titles ---------- */
+
+.main_frame .left_frame .left_title {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 123.6%;
+  color: #2b2b2b;
+  text-transform: capitalize;
+  margin-bottom: 15px;
+}
+
+/* ---------- Languages & Skills (progress bars) ---------- */
+
+.main_frame .left_frame .left_3,
+.main_frame .left_frame .left_4 {
+  width: 220px;
+}
+
+.main_frame .left_frame .progress_item {
+  margin-bottom: 9px;
+}
+
+.main_frame .left_frame .progress_item:last-child {
+  margin-bottom: 0;
+}
+
+.main_frame .left_frame .progress_text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  line-height: 24px;
+  color: #767676;
+  text-transform: capitalize;
+  margin-bottom: 5px;
+}
+
+.main_frame .left_frame .progress_bar {
+  position: relative;
+  width: 220px;
+  height: 4px;
+  border: 0.5px solid #ffb400;
+  border-radius: 30px;
+}
+
+.main_frame .left_frame .progress_fill {
+  position: absolute;
+  top: 0.5px;
+  left: 0.5px;
+  height: 2px;
+  border-radius: 30px;
+  background: #ffb400;
+}
+
+/* ---------- Extra Skills ---------- */
+
+.main_frame .left_frame .left_5 {
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+}
+
+.main_frame .left_frame .left_5 .left_title {
+  margin-bottom: 15px;
+}
+
+.main_frame .left_frame .extra_item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  height: 24px;
+  margin-bottom: 5px;
+  font-size: 15px;
+  line-height: 24px;
+  color: #767676;
+  text-transform: capitalize;
+}
+
+.main_frame .left_frame .extra_item:last-child {
+  margin-bottom: 0;
+}
+
+.main_frame .left_frame .extra_icon {
+  flex-shrink: 0;
+}
+
+/* ================= MIDDLE FRAME (draft) ================= */
+
+.main_frame .midd_frame {
+  position: relative;
+  width: 970px;
+  height: 1259px;
+  margin-left: 30px;
+  margin-right: 27px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.main_frame .midd_frame .draft_hero {
+  width: 970px;
+  height: 463px;
+  margin-top: 3px;
+  background-color: #d8dee9;
+}
+
+.main_frame .midd_frame .draft_section {
+  margin-top: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main_frame .midd_frame .draft_title {
+  width: 200px;
+  height: 30px;
+  background-color: #d8dee9;
+}
+
+.main_frame .midd_frame .draft_desc {
+  width: 450px;
+  height: 50px;
+  margin-top: 20px;
+  background-color: #d8dee9;
+}
+
+.main_frame .midd_frame .draft_cards {
+  width: 970px;
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.main_frame .midd_frame .draft_card {
+  height: 220px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.main_frame .midd_frame .draft_card_icon {
+  width: 80px;
+  height: 80px;
+  background-color: #d8dee9;
+}
+
+.main_frame .midd_frame .draft_card_line {
+  width: 160px;
+  height: 16px;
+  background-color: #d8dee9;
+}
+
+.main_frame .midd_frame .draft_card_line.short {
+  width: 220px;
+  height: 12px;
+}
+
+/* ================= RIGHT FRAME ================= */
+
+.main_frame .right_frame {
+  position: relative;
+  width: 108px;
+  height: 1315px;
+  background-color: rgb(204, 220, 252);
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
