@@ -16,14 +16,28 @@ app.use(express.urlencoded({ extended: true }));
 app.set("views", "views");
 app.set("view engine", "ejs");
 
-// 4 Routing
-app.post("/create-item", (req, res) => {
-  console.log(req.body);
-  res.json({ test: "success" });
+// 4 Routing code
+app.post("/create-item", async (req, res) => {
+  console.log("user entered /create-item");
+  const new_reja = req.body.reja;
+  try {
+    await db.collection("plans").insertOne({ reja: new_reja });
+    res.end("successfully added");
+  } catch (err) {
+    console.log(err);
+    res.end("something went wrong");
+  }
 });
 
-app.get("/", function (req, res) {
-  res.render("reja");
+app.get("/", async function (req, res) {
+  console.log("user entered /");
+  try {
+    const data = await db.collection("plans").find().toArray();
+    res.render("reja", { items: data });
+  } catch (err) {
+    console.log(err);
+    res.end("something went wrong");
+  }
 });
 
 module.exports = app;
