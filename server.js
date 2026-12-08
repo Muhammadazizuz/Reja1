@@ -31,15 +31,12 @@ app.post("/create-item", (req, res) => {
 });
 
 app.get("/", function (req, res) {
-  res.render("xarid");
+  res.render("reja");
 });
 
-app.get("/harid", (req, res) => {
-  res.render("harid", { user: user });
-});
 
 const server = http.createServer(app);
 let PORT = 3000;
 server.listen(PORT, function () {
-  console.log(`The server ran successfully on port: ${PORT}`);
+  console.log(`The server ran successfully on port: ${PORT}, http://localhost:${PORT}`);
 });
