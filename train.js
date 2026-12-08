@@ -1,4 +1,17 @@
-// //MITASK 1
+//MITASK B
+function sonsana(matn) {
+    let count = 0;
+    for (const i of matn){
+        if (i >= "0" && i <= "9"){
+            count++;        }
+    }
+    return count;
+}
+
+console.log(sonsana("Mana senga 1olam-olam gul12321"))
+console.log(sonsana("1248y12894128481728470127"))
+console.log(sonsana("bir1ikki2uh3to'rt4besh5olti6yetti7sakkiz8to'qqiz9"))
+// //MITASK A
 
 // function countLetter(char, word) {
 //     let total = 0;
@@ -16,15 +29,15 @@
 // console.log(countLetter("w", "wooowow"));
 // console.log(countLetter("i", "indigo"));
 
-console.log("Jack Ma maslahatlari");
-const list = [
-  "yahshi talaba boling", // 0-20
-  "togri boshliq tanlang va koproq hato qiling", // 20-30
-  "uzingizga ishlashingizni boshlang", // 30-40
-  "siz kuchli bolgan narsalarni qiling", // 40-50
-  "yoshlarga investitsiya qiling", // 50-60
-  "endi dam oling, foydasi yo q endi", // 60
-];
+// console.log("Jack Ma maslahatlari");
+// const list = [
+//   "yahshi talaba boling", // 0-20
+//   "togri boshliq tanlang va koproq hato qiling", // 20-30
+//   "uzingizga ishlashingizni boshlang", // 30-40
+//   "siz kuchli bolgan narsalarni qiling", // 40-50
+//   "yoshlarga investitsiya qiling", // 50-60
+//   "endi dam oling, foydasi yo q endi", // 60
+// ];
 
 // async function maslahatBering(a, callback) {
 //   if (typeof a !== "number") throw new Error("insert a number", null);
@@ -49,7 +62,7 @@ const list = [
     
 //   }
 // }
-console.log("Pass here 0");
+// console.log("Pass here 0");
 // maslahatBering(99, (err, data) => {
 //   if (err) console.log("ERROR:", err);
 //   console.log("javob:", data);
@@ -83,26 +96,26 @@ console.log("Pass here 0");
 
 // run();
 
-async function maslahatBering(a, callback) {
-  if (typeof a !== "number") throw new Error("insert a number", null);
-  else if (a <= 20) return (null, list[0]);
-  else if (a > 20 && a <= 30) callback(null,list[1]);
-  else if (a > 30 && a <= 40) callback(null,list[2]);
-  else if (a > 40 && a <= 50) callback(null,list[3]);
-  else if (a > 50 && a <= 60) callback(null,list[4]);
-  else {        
-    // return list[5];
+// async function maslahatBering(a, callback) {
+//   if (typeof a !== "number") throw new Error("insert a number", null);
+//   else if (a <= 20) return (null, list[0]);
+//   else if (a > 20 && a <= 30) callback(null,list[1]);
+//   else if (a > 30 && a <= 40) callback(null,list[2]);
+//   else if (a > 40 && a <= 50) callback(null,list[3]);
+//   else if (a > 50 && a <= 60) callback(null,list[4]);
+//   else {        
+//     // return list[5];
 
-    setInterval(function (){
-        callback(null, list[5])
-    }, 2000);
+//     setInterval(function (){
+//         callback(null, list[5])
+//     }, 2000);
     
-  }
-}
+//   }
+// }
 
-maslahatBering(99, (err, data) => {
-  if (err) console.log("ERROR:", err);
-  else {
-    console.log(data);
-  }
-});
+// maslahatBering(99, (err, data) => {
+//   if (err) console.log("ERROR:", err);
+//   else {
+//     console.log(data);
+//   }
+// });
