@@ -4,7 +4,7 @@ const app = express();
 
 // MongoDB connect
 const db = require("./server").db();
-
+const mongodb = require("mongodb");
 // 1 Kirish code
 app.use(express.static("public"));
 app.use(express.json());
@@ -25,9 +25,16 @@ app.post("/create-item", (req, res) => {
       console.log(err);
       res.end("something went wrong");
     } else {
-      res.redirect("/");
+      res.json({ _id: data.insertedId, reja: new_reja });
     }
   });
+});
+
+app.post("/delete-item", (req,res)=>{
+  const id = req.body.id;
+  db.collection("plans").deleteOne({_id: new mongodb.ObjectId(id)}, function(err, data){
+    res.json({state: "success"});
+  })
 });
 
 app.get("/", function (req, res) {

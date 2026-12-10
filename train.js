@@ -1,16 +1,50 @@
-//MITASK B
-function sonsana(matn) {
-    let count = 0;
-    for (const i of matn){
-        if (i >= "0" && i <= "9"){
-            count++;        }
-    }
-    return count;
+//MITASK C
+class Shop {
+  constructor(non, lagmon, cola) {
+    this.non = non;
+    this.lagmon = lagmon;
+    this.cola = cola;
+  }
+
+  qoldiq() {
+    const now = new Date();
+    const vaqt = `${now.getHours()}:${String(now.getMinutes()).padStart(2, "0")}`;
+    console.log(`Hozir ${vaqt}da ${this.non}ta non, ${this.lagmon}ta lag'mon va ${this.cola}ta cola mavjud!`);
+  }
+
+  sotish(mahsulot, soni) {
+    this[mahsulot] -= soni;
+    console.log(`${soni}ta ${mahsulot} sotildi`);
+  }
+
+  qabul(mahsulot, soni) {
+    this[mahsulot] += soni;
+    console.log(`${soni}ta ${mahsulot} qabul qilindi`);
+  }
 }
 
-console.log(sonsana("Mana senga 1olam-olam gul12321"))
-console.log(sonsana("1248y12894128481728470127"))
-console.log(sonsana("bir1ikki2uh3to'rt4besh5olti6yetti7sakkiz8to'qqiz9"))
+const shop = new Shop(4, 5, 2);
+shop.qoldiq();
+shop.sotish("non", 3);
+shop.qabul("cola", 4);
+shop.qoldiq();
+shop.sotish("lagmon", 3);
+shop.qabul("cola", 40);
+shop.qoldiq();
+
+// //MITASK B
+// function sonsana(matn) {
+//     let count = 0;
+//     for (const i of matn){
+//         if (i >= "0" && i <= "9"){
+//             count++;        }
+//     }
+//     return count;
+// }
+
+// console.log(sonsana("Mana senga 1olam-olam gul12321"))
+// console.log(sonsana("1248y12894128481728470127"))
+// console.log(sonsana("bir1ikki2uh3to'rt4besh5olti6yetti7sakkiz8to'qqiz9"))
 // //MITASK A
 
 // function countLetter(char, word) {
