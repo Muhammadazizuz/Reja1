@@ -59,10 +59,34 @@ document.addEventListener("click", function (e) {
     //   alert("rad etildi")
     // }
   }
-});
-document.addEventListener("click", function (e) {
-  console.log(e);
-  if (e.target.classList.contains("edit-me")) {
-    alert("siz o'zgartirish tugmasini bosdingiz!");
+
+  //
+  //edit
+  //
+  
+  if (e.target.classList.contains("edit-me")){
+  let userInput = prompt("O'zgartirishni kiriting", e.target.parentElement.parentElement.querySelector(".item-text").innerHTML);
+  if(userInput){
+    axios
+      .post("/edit-item", {
+        id: e.target.getAttribute("data-id"),
+        new_input : userInput,
+      })
+      .then((response) => {
+        console.log(response);
+        e.target.parentElement.parentElement.querySelector(".item-text").innerHTML = userInput;
+      })
+      .catch((err) => {
+      
+      })
   }
+}
 });
+
+document.getElementById("clean-all").addEventListener("click", function(){
+  axios.post("delete-all", {delete_all: true}).then(response =>{
+    alert(response.data.state);
+    document.location.reload();
+  })
+})
+
