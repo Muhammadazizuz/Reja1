@@ -1,36 +1,51 @@
-//MITASK C
-class Shop {
-  constructor(non, lagmon, cola) {
-    this.non = non;
-    this.lagmon = lagmon;
-    this.cola = cola;
-  }
+//MITASK D
 
-  qoldiq() {
-    const now = new Date();
-    const vaqt = `${now.getHours()}:${String(now.getMinutes()).padStart(2, "0")}`;
-    console.log(`Hozir ${vaqt}da ${this.non}ta non, ${this.lagmon}ta lag'mon va ${this.cola}ta cola mavjud!`);
-  }
+function tekshir(input1, input2){
+    a = input1.split("").sort().join("");
+    b= input2.split("").sort().join("");
 
-  sotish(mahsulot, soni) {
-    this[mahsulot] -= soni;
-    console.log(`${soni}ta ${mahsulot} sotildi`);
-  }
-
-  qabul(mahsulot, soni) {
-    this[mahsulot] += soni;
-    console.log(`${soni}ta ${mahsulot} qabul qilindi`);
-  }
+    return a=== b;
 }
 
-const shop = new Shop(4, 5, 2);
-shop.qoldiq();
-shop.sotish("non", 3);
-shop.qabul("cola", 4);
-shop.qoldiq();
-shop.sotish("lagmon", 3);
-shop.qabul("cola", 40);
-shop.qoldiq();
+console.log(tekshir("input", "niptu"));
+console.log(tekshir("input", "input"));
+console.log(tekshir("mitgroup", "gmtiprou"));
+console.log(tekshir("hello", "1"));
+console.log(tekshir("jjjjjj", "jjjjjjii"));
+
+// //MITASK C
+// class Shop {
+//   constructor(non, lagmon, cola) {
+//     this.non = non;
+//     this.lagmon = lagmon;
+//     this.cola = cola;
+//   }
+
+//   qoldiq() {
+//     const now = new Date();
+//     const vaqt = `${now.getHours()}:${String(now.getMinutes()).padStart(2, "0")}`;
+//     console.log(`Hozir ${vaqt}da ${this.non}ta non, ${this.lagmon}ta lag'mon va ${this.cola}ta cola mavjud!`);
+//   }
+
+//   sotish(mahsulot, soni) {
+//     this[mahsulot] -= soni;
+//     console.log(`${soni}ta ${mahsulot} sotildi`);
+//   }
+
+//   qabul(mahsulot, soni) {
+//     this[mahsulot] += soni;
+//     console.log(`${soni}ta ${mahsulot} qabul qilindi`);
+//   }
+// }
+
+// const shop = new Shop(4, 5, 2);
+// shop.qoldiq();
+// shop.sotish("non", 3);
+// shop.qabul("cola", 4);
+// shop.qoldiq();
+// shop.sotish("lagmon", 3);
+// shop.qabul("cola", 40);
+// shop.qoldiq();
 
 // //MITASK B
 // function sonsana(matn) {
